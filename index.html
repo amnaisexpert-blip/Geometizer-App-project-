@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geometizer App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>GEOMETIZER APP</h1>
+
+    <!-- RECTANGLE -->
+    <div class="card">
+        <h2>Rectangle</h2>
+        <input type="number" id="rectL" placeholder="Length">
+        <input type="number" id="rectW" placeholder="Width">
+        <button onclick="rectangle()">Calculate</button>
+        <p id="rectOut"></p>
+    </div>
+
+    <!-- CIRCLE -->
+    <div class="card">
+        <h2>Circle</h2>
+        <input type="number" id="radius" placeholder="Radius">
+        <button onclick="circle()">Calculate</button>
+        <p id="circleOut"></p>
+    </div>
+
+    <!-- SQUARE -->
+    <div class="card">
+        <h2>Square</h2>
+        <input type="number" id="side" placeholder="Side">
+        <button onclick="square()">Calculate</button>
+        <p id="squareOut"></p>
+    </div>
+
+    <!-- TRIANGLE -->
+    <div class="card">
+        <h2>Triangle</h2>
+        <input type="number" id="base" placeholder="Base">
+        <input type="number" id="height" placeholder="Height">
+        <button onclick="triangle()">Calculate</button>
+        <p id="triOut"></p>
+    </div>
+
+    <!-- PENTAGON -->
+    <div class="card">
+        <h2>Pentagon</h2>
+        <input type="number" id="pSide" placeholder="Side">
+        <input type="number" id="pApothem" placeholder="Apothem">
+        <button onclick="pentagon()">Calculate</button>
+        <p id="pentOut"></p>
+    </div>
+
+<!-- HEXAGON -->
+<div class="card">
+    <h2>Hexagon</h2>
+    <input type="number" id="hSide" placeholder="Side">
+    <input type="number" id="hApothem" placeholder="Apothem">
+    <button onclick="hexagon()">Calculate</button>
+    <p id="hexOut"></p>
+</div>
+    <script src="app.js"></script>
+</body>
+</html>
